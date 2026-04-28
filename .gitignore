@@ -1,0 +1,23 @@
+# ── Node.js ──
+node_modules/
+dist/
+.env
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+.env
+
+# ── Database & Reports ──
+backend/interview_analyzer.db
+backend/reports/
+backend/reports/*
+!backend/reports/.gitkeep
+
+# ── OS Files ──
+.DS_Store
+Thumbs.db

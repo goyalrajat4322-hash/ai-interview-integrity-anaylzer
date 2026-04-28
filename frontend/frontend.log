@@ -1,0 +1,15 @@
+
+> ai-interview-analyzer@1.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 174 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+1:19:01 AM [vite] hmr update /src/pages/Login.jsx
+1:19:33 AM [vite] hmr update /src/pages/Register.jsx
+1:23:38 AM [vite] hmr update /src/pages/Login.jsx
+1:24:19 AM [vite] hmr update /src/pages/Register.jsx
+1:54:45 AM [vite] hmr update /src/pages/SessionHistory.jsx
+1:54:52 AM [vite] hmr update /src/pages/SessionHistory.jsx

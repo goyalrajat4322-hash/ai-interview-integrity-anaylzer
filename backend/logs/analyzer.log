@@ -1,0 +1,276 @@
+2026-04-29 00:04:14,402 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:04:14,403 | database                  | INFO    | Session created: test-001
+2026-04-29 00:04:14,405 | database                  | INFO    | Session ended: test-001 (score=65.5)
+2026-04-29 00:04:14,406 | services.lip_sync_service | INFO    | Lip Sync Service initialized (window=30 frames).
+2026-04-29 00:04:46,962 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:05:54,206 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:05:54,207 | database                  | INFO    | Session created: test-1777401354
+2026-04-29 00:05:54,210 | database                  | INFO    | Session ended: test-1777401354 (score=65.5)
+2026-04-29 00:05:54,211 | services.lip_sync_service | INFO    | Lip Sync Service initialized (window=30 frames).
+2026-04-29 00:05:54,211 | services.lip_sync_service | INFO    | Lip Sync Service reset.
+2026-04-29 00:06:52,047 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:06:52,048 | database                  | INFO    | Session created: test-1777401412
+2026-04-29 00:06:52,050 | database                  | INFO    | Session ended: test-1777401412 (score=65.5)
+2026-04-29 00:06:52,052 | services.lip_sync_service | INFO    | Lip Sync Service initialized (window=30 frames).
+2026-04-29 00:06:52,052 | services.lip_sync_service | INFO    | Lip Sync Service reset.
+2026-04-29 00:06:52,053 | services.lip_sync_service | INFO    | Lip Sync Service reset.
+2026-04-29 00:06:52,053 | services.lip_sync_service | INFO    | Lip Sync Service reset.
+2026-04-29 00:06:52,055 | services.behavior_engine  | INFO    | Behavior Engine initialized (window=60 frames).
+2026-04-29 00:06:52,055 | services.behavior_engine  | INFO    | Behavior Engine reset.
+2026-04-29 00:06:52,055 | services.behavior_engine  | INFO    | Behavior Engine reset.
+2026-04-29 00:06:52,056 | services.scoring_engine   | INFO    | Scoring Engine initialized with weights: {'gaze_off_screen': 0.25, 'suspicious_objects': 0.2, 'multiple_persons': 0.2, 'audio_anomalies': 0.15, 'lip_sync_mismatch': 0.1, 'head_pose_anomaly': 0.1}
+2026-04-29 00:06:52,056 | services.scoring_engine   | INFO    | Scoring Engine reset.
+2026-04-29 00:06:52,056 | services.scoring_engine   | INFO    | Scoring Engine reset.
+2026-04-29 00:08:46,090 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:09:08,620 | matplotlib.font_manager   | WARNING | Matplotlib is building the font cache; this may take a moment.
+2026-04-29 00:09:13,423 | matplotlib.font_manager   | INFO    | Failed to extract font properties from /System/Library/Fonts/Supplemental/NISC18030.ttf: Could not set the fontsize (invalid pixel size; error code 0x17)
+2026-04-29 00:09:13,431 | matplotlib.font_manager   | INFO    | Failed to extract font properties from /System/Library/Fonts/LastResort.otf: tuple indices must be integers or slices, not str
+2026-04-29 00:09:13,435 | matplotlib.font_manager   | INFO    | Failed to extract font properties from /System/Library/PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc: Can not load face (locations (loca) table missing; error code 0x90)
+2026-04-29 00:09:13,440 | matplotlib.font_manager   | INFO    | Failed to extract font properties from /System/Library/Fonts/Apple Color Emoji.ttc: Could not set the fontsize (invalid pixel size; error code 0x17)
+2026-04-29 00:09:13,475 | matplotlib.font_manager   | INFO    | Failed to extract font properties from /System/Library/Fonts/SFIndia.ttc: Can not load face (SFNT font table missing; error code 0x8e)
+2026-04-29 00:09:13,537 | matplotlib.font_manager   | INFO    | generated new fontManager
+2026-04-29 00:09:21,135 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:09:22,358 | watchfiles.main           | INFO    | 1 change detected
+2026-04-29 00:09:22,972 | main                      | INFO    | ============================================================
+2026-04-29 00:09:22,972 | main                      | INFO    | AI Interview Integrity Analyzer — Starting Up
+2026-04-29 00:09:22,972 | main                      | INFO    | ============================================================
+2026-04-29 00:09:22,973 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:09:22,973 | main                      | INFO    | Server ready. Waiting for connections...
+2026-04-29 00:09:23,040 | watchfiles.main           | INFO    | 7 changes detected
+2026-04-29 00:14:53,521 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:14:55,213 | main                      | INFO    | ============================================================
+2026-04-29 00:14:55,213 | main                      | INFO    | AI Interview Integrity Analyzer — Starting Up
+2026-04-29 00:14:55,213 | main                      | INFO    | ============================================================
+2026-04-29 00:14:55,214 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:14:55,214 | main                      | INFO    | Server ready. Waiting for connections...
+2026-04-29 00:15:50,956 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:16:26,628 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:16:28,098 | main                      | INFO    | ============================================================
+2026-04-29 00:16:28,098 | main                      | INFO    | AI Interview Integrity Analyzer — Starting Up
+2026-04-29 00:16:28,098 | main                      | INFO    | ============================================================
+2026-04-29 00:16:28,100 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:16:28,100 | main                      | INFO    | Server ready. Waiting for connections...
+2026-04-29 00:16:28,679 | api.websocket             | INFO    | Loading AI models (first request)...
+2026-04-29 00:16:28,680 | services.vision_service   | INFO    | Initializing Vision Service...
+2026-04-29 00:16:31,068 | services.vision_service   | INFO    | YOLOv8 model loaded: yolov8n.pt
+2026-04-29 00:16:31,068 | services.vision_service   | ERROR   | Failed to load MediaPipe: module 'mediapipe' has no attribute 'solutions'
+2026-04-29 00:16:31,069 | services.vision_service   | INFO    | Vision Service ready.
+2026-04-29 00:16:31,069 | services.audio_service    | INFO    | Initializing Audio Service...
+2026-04-29 00:16:34,710 | services.audio_service    | ERROR   | Failed to load Whisper model: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>
+2026-04-29 00:16:34,712 | services.audio_service    | INFO    | Audio Service ready.
+2026-04-29 00:16:34,712 | services.lip_sync_service | INFO    | Lip Sync Service initialized (window=30 frames).
+2026-04-29 00:16:34,712 | services.behavior_engine  | INFO    | Behavior Engine initialized (window=60 frames).
+2026-04-29 00:16:34,713 | services.scoring_engine   | INFO    | Scoring Engine initialized with weights: {'gaze_off_screen': 0.25, 'suspicious_objects': 0.2, 'multiple_persons': 0.2, 'audio_anomalies': 0.15, 'lip_sync_mismatch': 0.1, 'head_pose_anomaly': 0.1}
+2026-04-29 00:16:34,713 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:16:34,713 | api.websocket             | INFO    | Analysis Pipeline ready.
+2026-04-29 00:16:34,713 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 00:16:35,346 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 00:23:34,750 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:23:34,959 | main                      | INFO    | ============================================================
+2026-04-29 00:23:34,959 | main                      | INFO    | AI Interview Integrity Analyzer — Starting Up
+2026-04-29 00:23:34,959 | main                      | INFO    | ============================================================
+2026-04-29 00:23:34,960 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:23:34,960 | main                      | INFO    | Server ready. Waiting for connections...
+2026-04-29 00:23:36,917 | api.websocket             | INFO    | Loading AI models (first request)...
+2026-04-29 00:23:36,917 | services.vision_service   | INFO    | Initializing Vision Service...
+2026-04-29 00:23:38,043 | services.vision_service   | INFO    | YOLOv8 model loaded: yolov8n.pt
+2026-04-29 00:23:39,230 | services.vision_service   | INFO    | MediaPipe FaceLandmarker loaded (max_faces=2)
+2026-04-29 00:23:39,230 | services.vision_service   | INFO    | Vision Service ready.
+2026-04-29 00:23:39,230 | services.audio_service    | INFO    | Initializing Audio Service...
+2026-04-29 00:23:39,812 | services.audio_service    | ERROR   | Failed to load Whisper model: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>
+2026-04-29 00:23:39,813 | services.audio_service    | INFO    | Audio Service ready.
+2026-04-29 00:23:39,813 | services.lip_sync_service | INFO    | Lip Sync Service initialized (window=30 frames).
+2026-04-29 00:23:39,813 | services.behavior_engine  | INFO    | Behavior Engine initialized (window=60 frames).
+2026-04-29 00:23:39,813 | services.scoring_engine   | INFO    | Scoring Engine initialized with weights: {'gaze_off_screen': 0.25, 'suspicious_objects': 0.2, 'multiple_persons': 0.2, 'audio_anomalies': 0.15, 'lip_sync_mismatch': 0.1, 'head_pose_anomaly': 0.1}
+2026-04-29 00:23:39,813 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:23:39,813 | api.websocket             | INFO    | Analysis Pipeline ready.
+2026-04-29 00:23:39,813 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 00:23:39,828 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 00:24:05,894 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 00:24:05,897 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 00:24:05,907 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 00:24:12,010 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 00:29:01,766 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 00:29:01,771 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 00:29:01,824 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 00:29:01,825 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 00:29:01,834 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 00:29:08,598 | database                  | INFO    | Session created: 87b393e4
+2026-04-29 00:29:08,599 | services.behavior_engine  | INFO    | Behavior Engine reset.
+2026-04-29 00:29:08,599 | services.scoring_engine   | INFO    | Scoring Engine reset.
+2026-04-29 00:29:08,600 | services.lip_sync_service | INFO    | Lip Sync Service reset.
+2026-04-29 00:29:08,600 | api.websocket             | INFO    | Session started: 87b393e4 (rajat)
+2026-04-29 00:30:49,628 | database                  | INFO    | Session ended: 87b393e4 (score=33.5)
+2026-04-29 00:30:49,911 | services.report_service   | INFO    | JSON report saved: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports/report_87b393e4.json
+2026-04-29 00:30:51,690 | services.report_service   | INFO    | PDF report saved: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports/report_87b393e4.pdf
+2026-04-29 00:30:51,690 | api.websocket             | INFO    | Session ended: 87b393e4 (score=33.5)
+2026-04-29 00:42:39,749 | database                  | INFO    | Session created: af2ddf92
+2026-04-29 00:42:39,751 | services.behavior_engine  | INFO    | Behavior Engine reset.
+2026-04-29 00:42:39,754 | services.scoring_engine   | INFO    | Scoring Engine reset.
+2026-04-29 00:42:39,755 | services.lip_sync_service | INFO    | Lip Sync Service reset.
+2026-04-29 00:42:39,772 | api.websocket             | INFO    | Session started: af2ddf92 (rajat)
+2026-04-29 00:42:56,624 | database                  | INFO    | Session ended: af2ddf92 (score=28.2)
+2026-04-29 00:42:56,731 | services.report_service   | INFO    | JSON report saved: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports/report_af2ddf92.json
+2026-04-29 00:42:56,737 | services.report_service   | INFO    | PDF report saved: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports/report_af2ddf92.pdf
+2026-04-29 00:42:56,737 | api.websocket             | INFO    | Session ended: af2ddf92 (score=28.2)
+2026-04-29 00:46:58,851 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:46:59,054 | main                      | INFO    | ============================================================
+2026-04-29 00:46:59,054 | main                      | INFO    | AI Interview Integrity Analyzer — Starting Up
+2026-04-29 00:46:59,054 | main                      | INFO    | ============================================================
+2026-04-29 00:46:59,055 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:46:59,055 | main                      | INFO    | Server ready. Waiting for connections...
+2026-04-29 00:47:00,005 | api.websocket             | INFO    | Loading AI models (first request)...
+2026-04-29 00:47:00,005 | services.vision_service   | INFO    | Initializing Vision Service...
+2026-04-29 00:47:01,217 | services.vision_service   | INFO    | YOLOv8 model loaded: yolov8n.pt
+2026-04-29 00:47:01,585 | services.vision_service   | INFO    | MediaPipe FaceLandmarker loaded (max_faces=2)
+2026-04-29 00:47:01,585 | services.vision_service   | INFO    | Vision Service ready.
+2026-04-29 00:47:01,585 | services.audio_service    | INFO    | Initializing Audio Service...
+2026-04-29 00:47:02,003 | services.audio_service    | ERROR   | Failed to load Whisper model: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>
+2026-04-29 00:47:02,004 | services.audio_service    | INFO    | Audio Service ready.
+2026-04-29 00:47:02,004 | services.lip_sync_service | INFO    | Lip Sync Service initialized (window=30 frames).
+2026-04-29 00:47:02,004 | services.behavior_engine  | INFO    | Behavior Engine initialized (window=60 frames).
+2026-04-29 00:47:02,004 | services.scoring_engine   | INFO    | Scoring Engine initialized with weights: {'gaze_off_screen': 0.25, 'suspicious_objects': 0.2, 'multiple_persons': 0.2, 'audio_anomalies': 0.15, 'lip_sync_mismatch': 0.1, 'head_pose_anomaly': 0.1}
+2026-04-29 00:47:02,005 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:47:02,005 | api.websocket             | INFO    | Analysis Pipeline ready.
+2026-04-29 00:47:02,005 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 00:47:02,023 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 00:53:39,852 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 00:53:39,882 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 00:55:23,048 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:55:23,141 | main                      | INFO    | ============================================================
+2026-04-29 00:55:23,141 | main                      | INFO    | AI Interview Integrity Analyzer — Starting Up
+2026-04-29 00:55:23,141 | main                      | INFO    | ============================================================
+2026-04-29 00:55:23,142 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:55:23,142 | main                      | INFO    | Server ready. Waiting for connections...
+2026-04-29 00:55:42,016 | passlib.handlers.bcrypt   | WARNING | (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/venv/lib/python3.14/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-04-29 00:56:31,086 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:56:31,178 | main                      | INFO    | ============================================================
+2026-04-29 00:56:31,178 | main                      | INFO    | AI Interview Integrity Analyzer — Starting Up
+2026-04-29 00:56:31,178 | main                      | INFO    | ============================================================
+2026-04-29 00:56:31,179 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:56:31,179 | main                      | INFO    | Server ready. Waiting for connections...
+2026-04-29 00:56:52,673 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:56:52,743 | main                      | INFO    | ============================================================
+2026-04-29 00:56:52,743 | main                      | INFO    | AI Interview Integrity Analyzer — Starting Up
+2026-04-29 00:56:52,743 | main                      | INFO    | ============================================================
+2026-04-29 00:56:52,744 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:56:52,744 | main                      | INFO    | Server ready. Waiting for connections...
+2026-04-29 00:57:14,122 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:57:14,210 | main                      | INFO    | ============================================================
+2026-04-29 00:57:14,210 | main                      | INFO    | AI Interview Integrity Analyzer — Starting Up
+2026-04-29 00:57:14,210 | main                      | INFO    | ============================================================
+2026-04-29 00:57:14,211 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:57:14,211 | main                      | INFO    | Server ready. Waiting for connections...
+2026-04-29 00:57:17,366 | database                  | INFO    | Session created: 51d0f031 for user: e49eb2b6-7ec9-4316-b7db-5794f71632ac
+2026-04-29 00:57:17,366 | api.routes                | INFO    | API: Session started — 51d0f031 (Test Candidate) for user e49eb2b6-7ec9-4316-b7db-5794f71632ac
+2026-04-29 00:57:17,371 | database                  | INFO    | Session ended: 51d0f031 (score=85.5)
+2026-04-29 00:57:56,952 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 00:57:57,038 | main                      | INFO    | ============================================================
+2026-04-29 00:57:57,038 | main                      | INFO    | AI Interview Integrity Analyzer — Starting Up
+2026-04-29 00:57:57,038 | main                      | INFO    | ============================================================
+2026-04-29 00:57:57,038 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 00:57:57,039 | main                      | INFO    | Server ready. Waiting for connections...
+2026-04-29 00:58:00,011 | database                  | INFO    | Session created: 66be833a for user: e49eb2b6-7ec9-4316-b7db-5794f71632ac
+2026-04-29 00:58:00,011 | api.routes                | INFO    | API: Session started — 66be833a (Test Candidate) for user e49eb2b6-7ec9-4316-b7db-5794f71632ac
+2026-04-29 00:58:00,017 | database                  | INFO    | Session ended: 66be833a (score=85.5)
+2026-04-29 00:58:00,121 | services.report_service   | INFO    | PDF report saved: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports/report_66be833a.pdf
+2026-04-29 01:05:07,825 | api.websocket             | INFO    | Loading AI models (first request)...
+2026-04-29 01:05:07,826 | services.vision_service   | INFO    | Initializing Vision Service...
+2026-04-29 01:05:09,322 | services.vision_service   | INFO    | YOLOv8 model loaded: yolov8n.pt
+2026-04-29 01:05:09,818 | services.vision_service   | INFO    | MediaPipe FaceLandmarker loaded (max_faces=2)
+2026-04-29 01:05:09,819 | services.vision_service   | INFO    | Vision Service ready.
+2026-04-29 01:05:09,819 | services.audio_service    | INFO    | Initializing Audio Service...
+2026-04-29 01:05:10,289 | services.audio_service    | ERROR   | Failed to load Whisper model: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>
+2026-04-29 01:05:10,289 | services.audio_service    | INFO    | Audio Service ready.
+2026-04-29 01:05:10,289 | services.lip_sync_service | INFO    | Lip Sync Service initialized (window=30 frames).
+2026-04-29 01:05:10,289 | services.behavior_engine  | INFO    | Behavior Engine initialized (window=60 frames).
+2026-04-29 01:05:10,289 | services.scoring_engine   | INFO    | Scoring Engine initialized with weights: {'gaze_off_screen': 0.25, 'suspicious_objects': 0.2, 'multiple_persons': 0.2, 'audio_anomalies': 0.15, 'lip_sync_mismatch': 0.1, 'head_pose_anomaly': 0.1}
+2026-04-29 01:05:10,289 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 01:05:10,289 | api.websocket             | INFO    | Analysis Pipeline ready.
+2026-04-29 01:05:10,289 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:05:10,291 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:05:10,291 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:05:39,222 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:05:42,224 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:13:44,627 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 01:13:44,823 | main                      | INFO    | ============================================================
+2026-04-29 01:13:44,823 | main                      | INFO    | AI Interview Integrity Analyzer — Starting Up
+2026-04-29 01:13:44,823 | main                      | INFO    | ============================================================
+2026-04-29 01:13:44,824 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 01:13:44,824 | main                      | INFO    | Server ready. Waiting for connections...
+2026-04-29 01:14:59,582 | api.websocket             | INFO    | Loading AI models (first request)...
+2026-04-29 01:14:59,583 | services.vision_service   | INFO    | Initializing Vision Service...
+2026-04-29 01:15:01,137 | services.vision_service   | INFO    | YOLOv8 model loaded: yolov8n.pt
+2026-04-29 01:15:01,585 | services.vision_service   | INFO    | MediaPipe FaceLandmarker loaded (max_faces=2)
+2026-04-29 01:15:01,585 | services.vision_service   | INFO    | Vision Service ready.
+2026-04-29 01:15:01,585 | services.audio_service    | INFO    | Initializing Audio Service...
+2026-04-29 01:15:02,150 | services.audio_service    | ERROR   | Failed to load Whisper model: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>
+2026-04-29 01:15:02,150 | services.audio_service    | INFO    | Audio Service ready.
+2026-04-29 01:15:02,150 | services.lip_sync_service | INFO    | Lip Sync Service initialized (window=30 frames).
+2026-04-29 01:15:02,150 | services.behavior_engine  | INFO    | Behavior Engine initialized (window=60 frames).
+2026-04-29 01:15:02,150 | services.scoring_engine   | INFO    | Scoring Engine initialized with weights: {'gaze_off_screen': 0.25, 'suspicious_objects': 0.2, 'multiple_persons': 0.2, 'audio_anomalies': 0.15, 'lip_sync_mismatch': 0.1, 'head_pose_anomaly': 0.1}
+2026-04-29 01:15:02,150 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 01:15:02,150 | api.websocket             | INFO    | Analysis Pipeline ready.
+2026-04-29 01:15:02,151 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:15:02,151 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:15:02,153 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:15:06,510 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:15:06,538 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:15:06,538 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:15:06,550 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:15:14,061 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:15:17,065 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:15:54,099 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:15:54,108 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:15:54,111 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:16:28,809 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:16:31,812 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:17:28,106 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:17:28,107 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:17:28,116 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:17:29,861 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:17:32,867 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:19:57,961 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:19:57,964 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:19:57,965 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:21:58,000 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:21:58,012 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:21:58,018 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:26:24,068 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:26:24,069 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:26:24,077 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:40:30,980 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:40:31,052 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:40:31,052 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:40:31,062 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:40:34,084 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:40:37,094 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:40:39,233 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:40:44,546 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:40:48,235 | database                  | INFO    | Session created: c1de744b for user: e49eb2b6-7ec9-4316-b7db-5794f71632ac
+2026-04-29 01:40:48,235 | services.behavior_engine  | INFO    | Behavior Engine reset.
+2026-04-29 01:40:48,235 | services.scoring_engine   | INFO    | Scoring Engine reset.
+2026-04-29 01:40:48,235 | services.lip_sync_service | INFO    | Lip Sync Service reset.
+2026-04-29 01:40:48,236 | api.websocket             | INFO    | Session started: c1de744b (Unknown Candidate) for user e49eb2b6-7ec9-4316-b7db-5794f71632ac
+2026-04-29 01:41:16,284 | database                  | INFO    | Session ended: c1de744b (score=23.7)
+2026-04-29 01:41:16,389 | services.report_service   | INFO    | JSON report saved: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports/report_c1de744b.json
+2026-04-29 01:41:16,493 | services.report_service   | INFO    | PDF report saved: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports/report_c1de744b.pdf
+2026-04-29 01:41:16,493 | api.websocket             | INFO    | Session ended: c1de744b (score=23.7)
+2026-04-29 01:41:20,346 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:41:22,753 | services.report_service   | INFO    | PDF report saved: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports/report_c1de744b.pdf
+2026-04-29 01:41:23,352 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:44:41,645 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:44:41,646 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:44:41,650 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:44:42,598 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:44:44,955 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:44:45,597 | api.websocket             | INFO    | WebSocket connection established.
+2026-04-29 01:49:05,501 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:49:05,505 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:49:05,505 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:49:05,505 | api.websocket             | INFO    | WebSocket disconnected (session=None)

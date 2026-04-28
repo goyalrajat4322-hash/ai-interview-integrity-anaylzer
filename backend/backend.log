@@ -1,0 +1,183 @@
+2026-04-29 01:13:44,627 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+INFO:     Started server process [43591]
+INFO:     Waiting for application startup.
+2026-04-29 01:13:44,823 | main                      | INFO    | ============================================================
+2026-04-29 01:13:44,823 | main                      | INFO    | AI Interview Integrity Analyzer — Starting Up
+2026-04-29 01:13:44,823 | main                      | INFO    | ============================================================
+2026-04-29 01:13:44,824 | database                  | INFO    | Database initialized at /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/sessions.db
+2026-04-29 01:13:44,824 | main                      | INFO    | Server ready. Waiting for connections...
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61975 - "OPTIONS /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61977 - "OPTIONS /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61975 - "GET /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61975 - "GET /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61983 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62019 - "OPTIONS /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62020 - "OPTIONS /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62019 - "GET /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62019 - "GET /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62045 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:14:59,582 | api.websocket             | INFO    | Loading AI models (first request)...
+2026-04-29 01:14:59,583 | services.vision_service   | INFO    | Initializing Vision Service...
+2026-04-29 01:15:01,137 | services.vision_service   | INFO    | YOLOv8 model loaded: yolov8n.pt
+I0000 00:00:1777405501.512318 4538735 init-domain.cc:128] Fiber init: default domain = pthread, concurrency = 11, prefix = pthread-default
+W0000 00:00:1777405501.514589 4538735 face_landmarker_graph.cc:180] Sets FaceBlendshapesGraph acceleration to xnnpack by default.
+I0000 00:00:1777405501.566993 4538735 gl_context.cc:407] GL version: 2.1 (2.1 Metal - 90.5), renderer: Apple M4
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1777405501.574020 4538738 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1777405501.581576 4538742 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+2026-04-29 01:15:01,585 | services.vision_service   | INFO    | MediaPipe FaceLandmarker loaded (max_faces=2)
+2026-04-29 01:15:01,585 | services.vision_service   | INFO    | Vision Service ready.
+2026-04-29 01:15:01,585 | services.audio_service    | INFO    | Initializing Audio Service...
+2026-04-29 01:15:02,150 | services.audio_service    | ERROR   | Failed to load Whisper model: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>
+2026-04-29 01:15:02,150 | services.audio_service    | INFO    | Audio Service ready.
+2026-04-29 01:15:02,150 | services.lip_sync_service | INFO    | Lip Sync Service initialized (window=30 frames).
+2026-04-29 01:15:02,150 | services.behavior_engine  | INFO    | Behavior Engine initialized (window=60 frames).
+2026-04-29 01:15:02,150 | services.scoring_engine   | INFO    | Scoring Engine initialized with weights: {'gaze_off_screen': 0.25, 'suspicious_objects': 0.2, 'multiple_persons': 0.2, 'audio_anomalies': 0.15, 'lip_sync_mismatch': 0.1, 'head_pose_anomaly': 0.1}
+2026-04-29 01:15:02,150 | services.report_service   | INFO    | Report Service initialized. Reports dir: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports
+2026-04-29 01:15:02,150 | api.websocket             | INFO    | Analysis Pipeline ready.
+2026-04-29 01:15:02,151 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection closed
+2026-04-29 01:15:02,151 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     127.0.0.1:62048 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:15:02,153 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+2026-04-29 01:15:06,510 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     connection closed
+INFO:     127.0.0.1:62066 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:15:06,538 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection closed
+2026-04-29 01:15:06,538 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     127.0.0.1:62068 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:15:06,550 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+2026-04-29 01:15:14,061 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     connection closed
+INFO:     127.0.0.1:62077 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:15:17,065 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+INFO:     127.0.0.1:62084 - "OPTIONS /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62084 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62088 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:15:54,099 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+2026-04-29 01:15:54,108 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     connection closed
+INFO:     127.0.0.1:62090 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:15:54,111 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+2026-04-29 01:16:28,809 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     connection closed
+INFO:     127.0.0.1:62086 - "GET /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62086 - "GET /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62104 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:16:31,812 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+INFO:     127.0.0.1:62128 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:17:28,106 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection closed
+2026-04-29 01:17:28,107 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     127.0.0.1:62130 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:17:28,116 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+2026-04-29 01:17:29,861 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     connection closed
+INFO:     127.0.0.1:62137 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:17:32,867 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+2026-04-29 01:19:57,961 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:19:57,964 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:19:57,965 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:62233 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62244 - "OPTIONS /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62244 - "POST /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62246 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62255 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:21:58,000 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+INFO:     127.0.0.1:62257 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:21:58,012 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+2026-04-29 01:21:58,018 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     connection closed
+INFO:     127.0.0.1:62355 - "OPTIONS /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62355 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62360 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:26:24,068 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection closed
+2026-04-29 01:26:24,069 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     127.0.0.1:62363 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:26:24,077 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+2026-04-29 01:40:30,980 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     connection closed
+INFO:     127.0.0.1:62602 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:40:31,052 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection closed
+2026-04-29 01:40:31,052 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     127.0.0.1:62604 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:40:31,062 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+2026-04-29 01:40:34,084 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     connection closed
+INFO:     127.0.0.1:62609 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:40:37,094 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+2026-04-29 01:40:39,233 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     connection closed
+INFO:     127.0.0.1:62612 - "OPTIONS /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62612 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62619 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:40:44,546 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+2026-04-29 01:40:48,235 | database                  | INFO    | Session created: c1de744b for user: e49eb2b6-7ec9-4316-b7db-5794f71632ac
+2026-04-29 01:40:48,235 | services.behavior_engine  | INFO    | Behavior Engine reset.
+2026-04-29 01:40:48,235 | services.scoring_engine   | INFO    | Scoring Engine reset.
+2026-04-29 01:40:48,235 | services.lip_sync_service | INFO    | Lip Sync Service reset.
+2026-04-29 01:40:48,236 | api.websocket             | INFO    | Session started: c1de744b (Unknown Candidate) for user e49eb2b6-7ec9-4316-b7db-5794f71632ac
+2026-04-29 01:41:16,284 | database                  | INFO    | Session ended: c1de744b (score=23.7)
+2026-04-29 01:41:16,389 | services.report_service   | INFO    | JSON report saved: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports/report_c1de744b.json
+2026-04-29 01:41:16,493 | services.report_service   | INFO    | PDF report saved: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports/report_c1de744b.pdf
+2026-04-29 01:41:16,493 | api.websocket             | INFO    | Session ended: c1de744b (score=23.7)
+2026-04-29 01:41:20,346 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     connection closed
+INFO:     127.0.0.1:62614 - "OPTIONS /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62629 - "OPTIONS /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62614 - "GET /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62614 - "GET /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62614 - "OPTIONS /api/download_report/c1de744b HTTP/1.1" 200 OK
+2026-04-29 01:41:22,753 | services.report_service   | INFO    | PDF report saved: /Users/rajatgoyal/.gemini/antigravity/scratch/ai-interview-analyzer/backend/data/reports/report_c1de744b.pdf
+INFO:     127.0.0.1:62629 - "GET /api/download_report/c1de744b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62634 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:41:23,352 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+INFO:     127.0.0.1:62695 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:44:41,645 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection closed
+2026-04-29 01:44:41,646 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     127.0.0.1:62697 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:44:41,650 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+INFO:     127.0.0.1:62699 - "GET /api/sessions HTTP/1.1" 200 OK
+2026-04-29 01:44:42,598 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     connection closed
+INFO:     127.0.0.1:62699 - "GET /api/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62703 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:44:44,955 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+INFO:     127.0.0.1:62705 - "WebSocket /ws/analyze" [accepted]
+2026-04-29 01:44:45,597 | api.websocket             | INFO    | WebSocket connection established.
+INFO:     connection open
+2026-04-29 01:49:05,501 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:49:05,505 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:49:05,505 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+2026-04-29 01:49:05,505 | api.websocket             | INFO    | WebSocket disconnected (session=None)
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:63175 - "OPTIONS /api/auth/login HTTP/1.1" 400 Bad Request

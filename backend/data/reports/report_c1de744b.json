@@ -1,0 +1,844 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-04-28T20:11:16.388635",
+    "system_version": "1.0.0",
+    "report_type": "interview_integrity_analysis"
+  },
+  "session": {
+    "id": "c1de744b",
+    "candidate_name": "Unknown Candidate",
+    "start_time": "2026-04-28T20:10:48.233774",
+    "end_time": "2026-04-28T20:11:16.284006",
+    "status": "completed"
+  },
+  "risk_assessment": {
+    "overall_score": 25.0,
+    "risk_level": "medium",
+    "confidence": 0.95,
+    "breakdown": {
+      "gaze_off_screen": 100.0,
+      "suspicious_objects": 0.0,
+      "multiple_persons": 0.0,
+      "audio_anomalies": 0.0,
+      "lip_sync_mismatch": 0.0,
+      "head_pose_anomaly": 0.0
+    }
+  },
+  "flags": [
+    {
+      "flag_type": "gaze_off_screen",
+      "severity": "high",
+      "message": "Frequent off-screen gaze (100% of time)",
+      "score_contribution": 100.0
+    }
+  ],
+  "events": [
+    {
+      "time": 2.35,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 2.39,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 2.42,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 2.46,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 2.63,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 2.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 3.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 3.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 3.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 3.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 3.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 4.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 4.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 4.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 4.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 4.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 5.05,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 5.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 5.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left-up) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 5.44,
+      "event_type": "whisper_detected",
+      "description": "Whispering or quiet secondary speech detected",
+      "severity": "medium"
+    },
+    {
+      "time": 5.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 5.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 6.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 6.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 6.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 6.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 6.85,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 7.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 7.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 7.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 7.65,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 7.85,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 8.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 8.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 8.43,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 8.65,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 8.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 9.05,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 9.23,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 9.43,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 9.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 9.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 10.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 10.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 10.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 10.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 10.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 11.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 11.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 11.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 11.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 11.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 12.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 12.23,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 12.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 12.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 12.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 13.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 13.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 13.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 13.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 13.83,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left-up) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 14.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 14.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 14.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 14.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 14.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 15.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 15.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 15.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 15.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 15.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 16.05,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 16.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 16.45,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 16.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 16.86,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 17.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 17.25,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 17.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 17.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 17.85,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 18.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 18.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 18.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 18.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 18.85,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 19.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 19.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 19.45,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 19.65,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 19.85,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 20.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 20.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 20.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 20.66,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 20.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 21.05,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 21.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 21.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 21.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 21.85,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 22.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 22.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 22.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 22.65,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 22.85,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 23.05,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 23.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 23.43,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 23.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 23.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 24.05,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 24.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 24.45,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 24.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 24.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 25.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 25.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 25.43,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 25.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 25.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 26.05,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 26.24,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 26.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 26.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 26.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 27.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 27.23,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 27.44,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 27.64,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 27.84,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    },
+    {
+      "time": 28.04,
+      "event_type": "sustained_off_screen_gaze",
+      "description": "Sustained off-screen gaze (left) for 1+ seconds",
+      "severity": "medium"
+    }
+  ],
+  "summary": {
+    "verdict": "Minor concerns detected. Manual review recommended.",
+    "risk_level": "medium",
+    "total_flags": 1,
+    "high_severity_flags": 1,
+    "top_concerns": [
+      "Frequent off-screen gaze (100% of time)"
+    ]
+  }
+}
